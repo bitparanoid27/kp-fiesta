@@ -59,6 +59,7 @@ const articleContent = {
     { articleLink: "/articles/nli", articleName: "I'm finally making AI projects"}, 
     { articleLink: "/articles/zettelkasten", articleName: "Zettelkasten a note taking system finally that works for me."}, 
     { articleLink: "/articles/reading", articleName: "What am I reading?"}, 
+    { articleLink: "/articles/reflections", articleName: "A letter of reflections"}, 
   ],
 };
 
