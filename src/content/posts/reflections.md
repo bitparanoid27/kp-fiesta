@@ -1,6 +1,6 @@
 ---
 title: "A letter of reflections"
-date: "29-10-2026"
+date: 29-10-2026
 ---
 
 ## Introduction
